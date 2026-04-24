@@ -1,0 +1,29 @@
+@import url('https://fonts.googleapis.com/css2?family=League+Spartan:wght@100..900&display=swap');
+
+
+@import "tailwindcss";
+
+@theme {
+  --breakpoint-sm: 48.01rem;
+  --font-spartan: 'League Spartan', sans-serif;
+
+}
+
+.menu-link-item-active::after{
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  transform: translateX(-50%);
+  height:2px;
+  width: 50%;
+  background-color: white;
+}
+
+.footer-menu .menu-link-item-active::after {
+  background-color: #9CA3AF;
+}
+
+.mobile-navbar .menu-link-item-active::after {
+  background-color: black;
+}
